@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fizjoterapia Dziecięca | Pomóż swojemu dziecku</title>
+    <meta name="description" content="Profesjonalna fizjoterapia dzieci i niemowląt. Terapia NDT-BOBATH, integracja sensoryczna, 3D terapia stóp. Pomóż swojemu dziecku rozwijać się prawidłowo.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👶</text></svg>">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">⭐</span>
+                <span class="logo-text">FIZJO<span class="logo-accent">DZIECKO</span></span>
+            </a>
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link">Start</a></li>
+                    <li><a href="#about" class="nav-link">O mnie</a></li>
+                    <li><a href="#services" class="nav-link">Metody</a></li>
+                    <li><a href="#problems" class="nav-link">Co leczymy</a></li>
+                    <li><a href="#pricing" class="nav-link">Cennik</a></li>
+                    <li><a href="#contact" class="nav-link">Kontakt</a></li>
+                </ul>
+            </nav>
+            <a href="#contact" class="btn btn-primary btn-sm">Umów wizytę</a>
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-particles">
+            <span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-main">
+                <span class="hero-badge">
+                    <span class="badge-icon">💚</span>
+                    Fizjoterapia dziecięca
+                </span>
+                <h1 class="hero-title">Pomóż swojemu <span class="highlight">dziecku rozwijać się</span> prawidłowo</h1>
+                <p class="hero-subtitle">Każde dziecko zasługuje na najlepszy start</p>
+                <p class="hero-description">Jestem fizjoterapeutką dziecięcą z 12-letnim doświadczeniem. Specjalizuję się w terapii niemowląt i dzieci z zaburzeniami neurologicznymi, asymetrią i problemami rozwojowymi.</p>
+                <div class="hero-cta">
+                    <a href="#contact" class="btn btn-primary btn-lg">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                            <line x1="16" y1="2" x2="16" y2="6"/>
+                            <line x1="8" y1="2" x2="8" y2="6"/>
+                        </svg>
+                        Umów konsultację
+                    </a>
+                    <a href="#services" class="btn btn-outline-white btn-lg">Poznaj metody</a>
+                </div>
+                <div class="hero-trust">
+                    <div class="trust-item">
+                        <span class="trust-number">2500+</span>
+                        <span class="trust-label">Dzieci</span>
+                    </div>
+                    <div class="trust-item">
+                        <span class="trust-number">12</span>
+                        <span class="trust-label">Lat doświadczenia</span>
+                    </div>
+                    <div class="trust-item">
+                        <span class="trust-number">98%</span>
+                        <span class="trust-label">Pozytywnych efektów</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-image-wrapper">
+                    <div class="image-placeholder">
+                        <div class="placeholder-content">
+                            <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                                <circle cx="12" cy="7" r="4"/>
+                            </svg>
+                            <span>Twoje zdjęcie</span>
+                            <small>Rekomendowane: 500x600px</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-floating-card card-1">
+                    <span class="floating-icon">👶</span>
+                    <span>Praca z niemowlętami</span>
+                </div>
+                <div class="hero-floating-card card-2">
+                    <span class="floating-icon">🦶</span>
+                    <span>3D Terapia stóp</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-visual">
+                    <div class="about-main-image">
+                        <div class="image-placeholder">
+                            <div class="placeholder-content">
+                                <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                                    <circle cx="12" cy="8" r="5"/>
+                                    <path d="M3 21v-2a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4v2"/>
+                                </svg>
+                                <span>Zdjęcie profilowe</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-cards">
+                        <div class="about-mini-card">
+                            <span class="mini-icon">🎓</span>
+                            <div>
+                                <strong>Magister fizjoterapii</strong>
+                                <span>AWF Warszawa</span>
+                            </div>
+                        </div>
+                        <div class="about-mini-card">
+                            <span class="mini-icon">⭐</span>
+                            <div>
+                                <strong>Specjalista dziecięcy</strong>
+                                <span>12 lat praktyki</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span class="section-tag">O mnie</span>
+                    <h2 class="section-title">Pomagam dzieciom <span class="highlight">rozwijać się</span> w prawidłowym kierunku</h2>
+                    
+                    <div class="about-text">
+                        <p>Jestem fizjoterapeutką z wieloletnim doświadczeniem w pracy z dziećmi i niemowlętami. Moja pasja to pomaganie najmłodszym pacjentom w prawidłowym rozwoju ruchowym.</p>
+                        <p>Współpracuję z dziećmi od pierwszych dni życia, pomagając w przypadkach asymetrii, zaburzeń napięcia mięśniowego i opóźnień rozwojowych. Każde dziecko jest inne - dlatego dobieram metody indywidualnie.</p>
+                    </div>
+
+                    <div class="about-approach">
+                        <h3>Moje podejście</h3>
+                        <div class="approach-items">
+                            <div class="approach-item">
+                                <span class="check">✓</span>
+                                <span>Indywidualny plan terapii dla każdego dziecka</span>
+                            </div>
+                            <div class="approach-item">
+                                <span class="check">✓</span>
+                                <span>Delikatne i bezpieczne metody dopasowane do wieku</span>
+                            </div>
+                            <div class="approach-item">
+                                <span class="check">✓</span>
+                                <span>Współpraca z rodzicami - uczę jak pomagać w domu</span>
+                            </div>
+                            <div class="approach-item">
+                                <span class="check">✓</span>
+                                <span>Komfortowa atmosfera - dziecko czuje się bezpiecznie</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services / Methods Section -->
+    <section class="services section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Metody terapeutyczne</span>
+                <h2 class="section-title">Jakie <span class="highlight">metody</span> stosuję</h2>
+                <p class="section-description"> Dobieram odpowiednią metodę terapii indywidualnie dla każdego dziecka, w zależności od jego potrzeb i problemu.</p>
+            </div>
+            
+            <div class="methods-grid">
+                <div class="method-card">
+                    <div class="method-icon">🧠</div>
+                    <h3>Terapia Integracji Sensorycznej</h3>
+                    <p>Wspieramy prawidłowy rozwój przetwarzania sensorycznego. Pomaga dzieciom z zaburzeniami sensorycznymi, trudnościami w koncentracji i problemami z koordynacją.</p>
+                    <span class="method-age">Dla dzieci 3-12 lat</span>
+                </div>
+
+                <div class="method-card">
+                    <div class="method-icon">🧠</div>
+                    <h3>Terapia neurorozwojowa</h3>
+                    <p>Specjalistyczna terapia dla dzieci z problemami neurologicznymi - MPD, zaburzenia neurorozwojowe, po urazach. Wspieramy prawidłowy rozwój.</p>
+                    <span class="method-age">Od niemowlęctwa</span>
+                </div>
+
+                <div class="method-card">
+                    <div class="method-icon">👶</div>
+                    <h3>NDT-BOBATH</h3>
+                    <p>Klasyczna metoda neurorozwojowa dla niemowląt i dzieci z zaburzeniami neurologicznymi. Normalizuje napięcie mięśniowe i wspiera prawidłowy rozwój.</p>
+                    <span class="method-age">Od niemowlęctwa</span>
+                </div>
+
+                <div class="method-card">
+                    <div class="method-icon">🍼</div>
+                    <h3>Praca z niemowlętami</h3>
+                    <p>Specjalistyczna terapia dla najmłodszych - od noworodków do rocznego dziecka. Pomagam z asymetrią, problemami z karmieniem i napięciem mięśniowym.</p>
+                    <span class="method-age">0-12 miesięcy</span>
+                </div>
+
+                <div class="method-card">
+                    <div class="method-icon">🦶</div>
+                    <h3>Trójplaszczyznowa terapia stóp</h3>
+                    <p>Nowoczesna metoda korekcji wad stóp u dzieci. Wspiera prawidłowy rozwój stóp i chodu w przypadku stóp koślawych, szpotaowych i innych deformacji.</p>
+                    <span class="method-age">Dla dzieci 2-14 lat</span>
+                </div>
+
+                <div class="method-card">
+                    <div class="method-icon">🏥</div>
+                    <h3>Taping medyczny</h3>
+                    <p>Specjalistyczne oklejwanie mięśni i stawów wspierające terapię. Pomaga w korekcji postawy, redukcji bólu i wspieraniu prawidłowego wzorca ruchu.</p>
+                    <span class="method-age">W każdym wieku</span>
+                </div>
+
+                <div class="method-card">
+                    <div class="method-icon">✋</div>
+                    <h3>TMPI</h3>
+                    <p>Terapia Manualna Powięziowa Integralna - zaawansowana metoda pracy z powięzią. Skuteczna w terapii napięć, bólu i ograniczeń ruchowych.</p>
+                    <span class="method-age">Dla dzieci i dorosłych</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problems Section -->
+    <section class="problems section" id="problems">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Co leczymy</span>
+                <h2 class="section-title">Z jakimi <span class="highlight">problemami</span> przychodzą rodzice</h2>
+                <p class="section-description">Rodzice przychodzą do mnie z różnymi wyzwaniami. Oto najczęstsze przypadki, z którymi pomagam.</p>
+            </div>
+            
+            <div class="problems-grid">
+                <div class="problem-card">
+                    <div class="problem-icon">🧠</div>
+                    <h3>Problemy neurologiczne</h3>
+                    <p>Terapia dzieci z mózgowym porażeniem dziecięcym, po urazach neurologicznych i z zaburzeniami neurorozwojowymi.</p>
+                </div>
+
+                <div class="problem-card">
+                    <div class="problem-icon">↔️</div>
+                    <h3>Asymetria ciała</h3>
+                    <p>Nierówności w ułożeniu ciała, główki, czy kończyn. Często widoczna przy leżeniu lub w trakcie podnoszenia dziecka.</p>
+                </div>
+
+                <div class="problem-card">
+                    <div class="problem-icon">💪</div>
+                    <h3>Zaburzenia napięcia mięśniowego</h3>
+                    <p>Zbyt wysokie lub zbyt niskie napięcie mięśniowe (hipertonia/hipotonia). Wpływa na rozwój ruchowy dziecka.</p>
+                </div>
+
+                <div class="problem-card">
+                    <div class="problem-icon">🐢</div>
+                    <h3>Opóźnienie rozwojowe</h3>
+                    <p>Dziecko później zaczyna siedzieć, raczkować, chodzić. Pomagam wspierać rozwój motoryczny.</p>
+                </div>
+
+                <div class="problem-card">
+                    <div class="problem-icon">🦶</div>
+                    <h3>Wady stóp i chodu</h3>
+                    <p>Stopy koślane, szpotawe, płaskie. Nieprawidłowy wzorzec chodu i ustawienia stóp.</p>
+                </div>
+
+                <div class="problem-card">
+                    <div class="problem-icon">📐</div>
+                    <h3>Wady postawy</h3>
+                    <p>Skoliozy, plecy okrągłe, barki wysunięte. Korygujemy prawidłową postawę ciała.</p>
+                </div>
+
+                <div class="problem-card">
+                    <div class="problem-icon">🤱</div>
+                    <h3>Problemy z karmieniem</h3>
+                    <p>Trudności z ssaniem, połykaniem u niemowląt. Współpraca z logopedą w kompleksowej pomocy.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="process section" id="process">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Jak wygląda terapia</span>
+                <h2 class="section-title">Ścieżka <span class="highlight">do zdrowia</span></h2>
+            </div>
+            
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Konsultacja</h3>
+                        <p>Wywiad z rodzicem, obserwacja dziecka, ocena rozwoju ruchowego i ewentualne badania.</p>
+                    </div>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Diagnostyka</h3>
+                        <p>Badanie funkcjonalne, testy specjalistyczne, określenie problemu i celów terapii.</p>
+                    </div>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Terapia</h3>
+                        <p>Regularne wizyty z odpowiednio dobranymi metodami. Dziecko uczy się przez zabawę.</p>
+                    </div>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Efekty</h3>
+                        <p>Regularna ocena postępów, wskazówki do pracy w domu, wsparcie rodzica.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing section" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Cennik</span>
+                <h2 class="section-title">Ile to <span class="highlight">kosztuje</span></h2>
+                <p class="section-description">Przejrzysty cennik. Płatność gotówką lub przelewem po wizycie.</p>
+            </div>
+
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Konsultacja</h3>
+                        <div class="pricing-price">
+                            <span class="currency">od </span>
+                            <span class="amount">120</span>
+                            <span class="currency"> zł</span>
+                        </div>
+                        <span class="pricing-time">60 minut</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>Wywiad z rodzicem</li>
+                        <li>Badanie dziecka</li>
+                        <li>Ocena rozwoju</li>
+                        <li>Plan terapii</li>
+                        <li>Wskazówki do domu</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline btn-full">Umów konsultację</a>
+                </div>
+
+                <div class="pricing-card featured">
+                    <div class="pricing-badge">Najczęściej wybierane</div>
+                    <div class="pricing-header">
+                        <h3>Wizyta terapii</h3>
+                        <div class="pricing-price">
+                            <span class="currency">od </span>
+                            <span class="amount">130</span>
+                            <span class="currency"> zł</span>
+                        </div>
+                        <span class="pricing-time">45 minut</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>Terapia dobierana indywidualnie</li>
+                        <li>Praca z dzieckiem</li>
+                        <li>Techniki specjalistyczne</li>
+                        <li>Ćwiczenia do domu</li>
+                        <li>Notatka dla rodzica</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary btn-full">Umów wizytę</a>
+                </div>
+
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Pakiet 10 wizyt</h3>
+                        <div class="pricing-price">
+                            <span class="currency">od </span>
+                            <span class="amount">1100</span>
+                            <span class="currency"> zł</span>
+                        </div>
+                        <span class="pricing-time">oszczędzasz ~15%</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>10 sesji terapeutycznych</li>
+                        <li>Indywidualny program</li>
+                        <li>Priorytetowe terminy</li>
+                        <li>BONUS: dodatkowa konsultacja</li>
+                        <li>Wsparcie między wizytami</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline btn-full">Wybierz pakiet</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq section" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">FAQ</span>
+                <h2 class="section-title">Częste <span class="highlight">pytania</span></h2>
+            </div>
+
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Od jakiego wieku przyjmuję dzieci?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Pracuję z dziećmi od pierwszych dni życia (noworodki) aż do około 14-16 roku życia. Posiadam doświadczenie w pracy z wcześniakami i niemowlętami.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Czy potrzebuję skierowania od lekarza?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Nie, nie jest wymagane skierowanie. Możesz umówić wizytę bezpośrednio. Jednak jeśli posiadasz skierowanie od neurologa lub pediaty, możesz otrzymać refundację NFZ.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Jak się przygotować do pierwszej wizyty?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Przywieź ze sobą dokumentację medyczną (jeśli posiadasz), listę przyjmowanych leków i wygodne ubranie pozwalające na swobodny ruch. Dziecko powinno być nakarmione i wypoczęte.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Ile wizyt będzie potrzebnych?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>To zależy od problemu. Zazwyczaj 5-15 wizyt przynosi widoczną poprawę. Po pierwszej konsultacji określę szacowaną liczbę spotkań i częstotliwość terapii.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Czy rodzic musi być obecny podczas terapii?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Tak, dla dzieci do około 10 roku życia wymagana jest obecność rodzica. Starsze dzieci mogą być same za zgodą rodzica. Rodzic jest ważnym partnerem w terapii - uczę go ćwiczeń do pracy domowej.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <span class="section-tag">Kontakt</span>
+                    <h2 class="section-title">Umów <span class="highlight">wizytę</span></h2>
+                    <p class="contact-intro">Skontaktuj się, aby umówić termin konsultacji. Odpowiadam tego samego dnia!</p>
+                    
+                    <div class="contact-methods">
+                        <a href="tel:+48123456789" class="contact-method">
+                            <div class="method-icon">📱</div>
+                            <div class="method-text">
+                                <span class="method-label">Zadzwoń</span>
+                                <span class="method-value">+48 123 456 789</span>
+                            </div>
+                        </a>
+
+                        <a href="mailto:kontakt@fizjodziecko.pl" class="contact-method">
+                            <div class="method-icon">✉️</div>
+                            <div class="method-text">
+                                <span class="method-label">Napisz</span>
+                                <span class="method-value">kontakt@fizjodziecko.pl</span>
+                            </div>
+                        </a>
+
+                        <div class="contact-method">
+                            <div class="method-icon">📍</div>
+                            <div class="method-text">
+                                <span class="method-label">Adres</span>
+                                <span class="method-value">ul. Przykładowa 15, Warszawa</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="opening-hours">
+                        <h4>Godziny przyjęć</h4>
+                        <div class="hours-list">
+                            <div class="hour-item">
+                                <span>Pon - Pt</span>
+                                <span>9:00 - 18:00</span>
+                            </div>
+                            <div class="hour-item">
+                                <span>Sobota</span>
+                                <span>9:00 - 14:00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-intro">
+                            <h3>Formularz kontaktowy</h3>
+                            <p>Opisz krótko problem - oddzwonię i ustalimy termin</p>
+                        </div>
+                        <div class="form-group">
+                            <label for="parentName">Imię rodzica</label>
+                            <input type="text" id="parentName" name="parentName" required placeholder="Jan Kowalski">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="childName">Imię dziecka</label>
+                                <input type="text" id="childName" name="childName" placeholder="Anna (opcjonalnie)">
+                            </div>
+                            <div class="form-group">
+                                <label for="childAge">Wiek dziecka</label>
+                                <input type="text" id="childAge" name="childAge" placeholder="np. 8 miesięcy">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required placeholder="twoj@email.pl">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Telefon *</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="123 456 789">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="problem">Opisz problem</label>
+                            <textarea id="problem" name="problem" rows="4" placeholder="Opisz krótko, co Cię niepokoi w rozwoju dziecka..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <span>Wyślij wiadomość</span>
+                            <span>📨</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="contact-map">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2443.7880194999976!2d21.01178067677536!3d52.23175457199416!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x471ecc8c92692e4d%3A0x1b83b1cc5b1d8b3c!2sWarsaw%2C%20Poland!5e0!3m2!1sen!2sus!4v1699999999999!5m2!1sen!2sus" 
+                    width="100%" 
+                    height="300" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="cta-final">
+        <div class="container">
+            <div class="cta-content">
+                <div class="cta-icon">💙</div>
+                <h2>Twoje dziecko zasługuje na najlepszą pomoc</h2>
+                <p>Nie zwlekaj - wczesna interwencja daje najlepsze efekty. Umów konsultację i daj swojemu dziecku szansę na prawidłowy rozwój.</p>
+                <a href="tel:+48123456789" class="btn btn-white btn-lg">
+                    📞 Zadzwoń: 123 456 789
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-icon">⭐</span>
+                        <span class="logo-text">FIZJO<span class="logo-accent">DZIECKO</span></span>
+                    </a>
+                    <p>Profesjonalna fizjoterapia dziecięca. Pomagam dzieciom rozwijać się prawidłowo od 2012 roku.</p>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Na skróty</h4>
+                    <ul>
+                        <li><a href="#home">Start</a></li>
+                        <li><a href="#about">O mnie</a></li>
+                        <li><a href="#services">Metody</a></li>
+                        <li><a href="#pricing">Cennik</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Metody</h4>
+                    <ul>
+                        <li><a href="#services">Terapia neurorozwojowa</a></li>
+                        <li><a href="#services">NDT-BOBATH</a></li>
+                        <li><a href="#services">Integracja sensoryczna</a></li>
+                        <li><a href="#services">3D Terapia stóp</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>Kontakt</h4>
+                    <ul>
+                        <li>📱 +48 123 456 789</li>
+                        <li>✉️ kontakt@fizjodziecko.pl</li>
+                        <li>📍 ul. Przykładowa 15, Warszawa</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 FizjoDziecko. Wszelkie prawa zastrzeżone.</p>
+                <p class="disclaimer">Strona ma charakter informacyjny. Nie zastępuje porady medycznej.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
